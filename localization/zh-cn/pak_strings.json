@@ -1,0 +1,1162 @@
+{
+  "989": {
+    "en": "Bare cannot read and write to its data directory:\n\n$1",
+    "zh": "Bare 无法读写其数据目录：\n\n$1"
+  },
+  "991": {
+    "en": "Your profile can not be used because it is from a newer version of Bare.\n\nSome features may be unavailable. Please specify a different profile directory or use a newer version of Bare.",
+    "zh": "您的个人资料来自较新版本的 Bare，因此无法使用。\n\n某些功能可能无法使用。请指定其他个人资料目录，或使用较新版本的 Bare。"
+  },
+  "993": {
+    "en": "Your preferences file is corrupt or invalid.\n\nBare is unable to recover your settings.",
+    "zh": "您的偏好设置文件已损坏或无效。\n\nBare 无法恢复您的设置。"
+  },
+  "1065": {
+    "en": "Adding to Bare…",
+    "zh": "正在添加到 Bare…"
+  },
+  "1066": {
+    "en": "$1 may be dangerous, so Bare has blocked it.",
+    "zh": "$1 可能有危险，因此 Bare 已将其屏蔽。"
+  },
+  "1067": {
+    "en": "This file is dangerous, so Bare has blocked it.",
+    "zh": "此文件有危险，因此 Bare 已将其屏蔽。"
+  },
+  "1068": {
+    "en": "$1 is dangerous, so Bare has blocked it.",
+    "zh": "$1 有危险，因此 Bare 已将其屏蔽。"
+  },
+  "1083": {
+    "en": "$1 has been added to Bare",
+    "zh": "已将“$1”添加到 Bare"
+  },
+  "1084": {
+    "en": "Manage your extensions by clicking Extensions in the Bare main menu.",
+    "zh": "点击 Bare 主菜单中的“扩展程序”即可管理您的扩展程序。"
+  },
+  "1088": {
+    "en": "Bare recommends that you remove it. <a href=\"$1\" aria-description=\"$2\" target=\"_blank\">Learn more about supported extensions</a>",
+    "zh": "Bare 建议您将其移除。<a href=\"$1\" aria-description=\"$2\" target=\"_blank\">详细了解受支持的扩展程序</a>"
+  },
+  "1089": {
+    "en": "{NUM_EXTENSIONS, plural,\n            =1 {Bare recommends that you remove it. <a href=\"$1\" aria-description=\"$2\" target=\"_blank\">Learn more about supported extensions</a>}\n            other {Bare recommends that you remove them. <a href=\"$1\" aria-description=\"$2\" target=\"_blank\">Learn more about supported extensions</a>}\n          }",
+    "zh": "{NUM_EXTENSIONS, plural,\n            =1 {Bare 建议您将其移除。<a href=\"$1\" aria-description=\"$2\" target=\"_blank\">详细了解受支持的扩展程序</a>}\n            other {Bare 建议您将其移除。<a href=\"$1\" aria-description=\"$2\" target=\"_blank\">详细了解受支持的扩展程序</a>}\n          }"
+  },
+  "1090": {
+    "en": "Remove $1 from Bare",
+    "zh": "从 Bare 中移除“$1”"
+  },
+  "1093": {
+    "en": "This extension contains malware and is unsafe. Remove it from Bare so it can no longer see and change your data on sites you visit, including your personal info.",
+    "zh": "此扩展程序包含恶意软件，存在安全隐患。请将其从 Bare 中移除，以防其继续查看和更改您在所访问网站上的数据（包括个人信息）。"
+  },
+  "1094": {
+    "en": "This extension violates the Chrome Web Store policy, and might be unsafe. Remove it from Bare so it can no longer see and change your data on sites you visit, including your personal info.",
+    "zh": "此扩展程序违反了 Chrome Web Store 政策，可能存在安全隐患。请将其从 Bare 中移除，以防其继续查看和更改您在所访问网站上的数据（包括个人信息）。"
+  },
+  "1095": {
+    "en": "This extension was unpublished by its developer, and might be unsafe. Remove it from Bare so it can no longer see and change your data on sites you visit, including your personal info.",
+    "zh": "此扩展程序已被其开发者下架，可能存在安全隐患。请将其从 Bare 中移除，以防其继续查看和更改您在所访问网站上的数据（包括个人信息）。"
+  },
+  "1096": {
+    "en": "Bare recommends you review this extension",
+    "zh": "Bare 建议您检查此扩展程序"
+  },
+  "1097": {
+    "en": "Bare can't verify where this extension comes from, and it might be unsafe. Remove it from Bare so it can no longer see and change your data on sites you visit, including personal info.",
+    "zh": "Bare 无法验证此扩展程序的来源，它可能存在安全隐患。请将其从 Bare 中移除，以防其继续查看和更改您在所访问网站上的数据（包括个人信息）。"
+  },
+  "1098": {
+    "en": "On • Bare can't verify where this extension comes from",
+    "zh": "已开启 • Bare 无法验证此扩展程序的来源"
+  },
+  "1099": {
+    "en": "Off • Bare can't verify where this extension comes from",
+    "zh": "已关闭 • Bare 无法验证此扩展程序的来源"
+  },
+  "1100": {
+    "en": "This extension hasn't published privacy practices, such as how it collects and uses data. Bare recommends that you remove it.",
+    "zh": "此扩展程序尚未公布隐私权惯例（例如其收集和使用数据的方式）。Bare 建议您将其移除。"
+  },
+  "1101": {
+    "en": "{NUM_EXTENSIONS, plural,\n     =1 {Bare recommends that you remove it}\n     other {Bare recommends that you remove them}}",
+    "zh": "{NUM_EXTENSIONS, plural,\n     =1 {Bare 建议您将其移除}\n     other {Bare 建议您将其移除}}"
+  },
+  "1102": {
+    "en": "Allow extension to show access requests in the Bare toolbar",
+    "zh": "允许扩展程序在 Bare 工具栏中显示访问请求"
+  },
+  "1103": {
+    "en": "Warning: Bare cannot prevent extensions from recording your browsing history. To disable this extension in Incognito mode, unselect this option.",
+    "zh": "警告：Bare 无法阻止扩展程序记录您的浏览历史记录。要在无痕模式下停用此扩展程序，请取消选择此选项。"
+  },
+  "1104": {
+    "en": "Remove from Bare",
+    "zh": "从 Bare 中移除"
+  },
+  "1105": {
+    "en": "In Bare",
+    "zh": "在 Bare 中"
+  },
+  "1106": {
+    "en": "Changes to this setting will be applied once Bare restarts.",
+    "zh": "对此设置的更改将在 Bare 重启后生效。"
+  },
+  "1132": {
+    "en": "Your organization requires you to sign into Bare",
+    "zh": "您的单位要求您登录 Bare"
+  },
+  "1140": {
+    "en": "Your organization manages Bare",
+    "zh": "您的单位管理着 Bare"
+  },
+  "1141": {
+    "en": "$1 manages Bare",
+    "zh": "$1 管理着 Bare"
+  },
+  "1142": {
+    "en": "Multiple organizations manage Bare",
+    "zh": "多个单位管理着 Bare"
+  },
+  "1143": {
+    "en": "To continue, sign in to Bare as $1. This makes sure that you've got your organization's policies.",
+    "zh": "要继续操作，请以 $1 的身份登录 Bare。这可确保您已应用贵单位的政策。"
+  },
+  "1150": {
+    "en": "Customize Bare",
+    "zh": "自定义 Bare"
+  },
+  "1151": {
+    "en": "Make Bare Yours",
+    "zh": "打造您的专属 Bare"
+  },
+  "1152": {
+    "en": "Reset to Default Bare",
+    "zh": "重置为默认 Bare"
+  },
+  "1222": {
+    "en": "Your Bare",
+    "zh": "您的 Bare"
+  },
+  "1232": {
+    "en": "Bare Apps",
+    "zh": "Bare 应用"
+  },
+  "1256": {
+    "en": " It also controls what page is shown when you start Bare. ",
+    "zh": " 它还会控制您在启动 Bare 时显示的页面。 "
+  },
+  "1257": {
+    "en": " It also controls what page is shown when you start Bare or search from the Omnibox. ",
+    "zh": " 它还会控制您在启动 Bare 或从多功能框搜索时显示的页面。 "
+  },
+  "1260": {
+    "en": "Discover great apps, games, extensions and themes for Bare.",
+    "zh": "探索适用于 Bare 的精彩应用、游戏、扩展程序和主题背景。"
+  },
+  "1286": {
+    "en": "Reinstall Bare",
+    "zh": "重新安装 Bare"
+  },
+  "1288": {
+    "en": "Can't update Bare",
+    "zh": "无法更新 Bare"
+  },
+  "1289": {
+    "en": "Bare couldn't update to the latest version, so you're missing out on new features and security fixes.",
+    "zh": "Bare 无法更新到最新版本，因此您将无法体验新功能和安全修复程序。"
+  },
+  "1312": {
+    "en": "Bare needs camera permission to create a 3D map of your surroundings",
+    "zh": "Bare 需要摄像头权限才能创建您周围环境的 3D 地图"
+  },
+  "1313": {
+    "en": "Bare needs camera permission for this site",
+    "zh": "Bare 需要获得此网站的摄像头权限"
+  },
+  "1314": {
+    "en": "Bare needs permission to track your hands",
+    "zh": "Bare 需要获得手部跟踪权限"
+  },
+  "1315": {
+    "en": "Bare needs microphone permission for this site",
+    "zh": "Bare 需要获得此网站的麦克风权限"
+  },
+  "1316": {
+    "en": "Bare needs camera and microphone permissions for this site",
+    "zh": "Bare 需要获得此网站的摄像头和麦克风权限"
+  },
+  "1317": {
+    "en": "Bare needs location permission for this site",
+    "zh": "Bare 需要获得此网站的位置权限"
+  },
+  "1318": {
+    "en": "Bare needs access to your local network to discover and use nearby devices",
+    "zh": "Bare 需要访问您的本地网络才能发现和使用附近的设备"
+  },
+  "1320": {
+    "en": "Bare needs permission to map your surroundings and track your hands",
+    "zh": "Bare 需要获得绘制周围环境地图和跟踪手部的权限"
+  },
+  "1324": {
+    "en": "Bare history",
+    "zh": "Bare 历史记录"
+  },
+  "1484": {
+    "en": "Your parent has turned off \"Permissions for sites, apps and extensions\" for Bare",
+    "zh": "您的家长已针对 Bare 关闭“网站、应用和扩展程序权限”"
+  },
+  "1523": {
+    "en": "Get Bare's strongest security",
+    "zh": "获取 Bare 最强安全保护"
+  },
+  "1630": {
+    "en": "To use Gemini in Bare, sign in with a different Google Account",
+    "zh": "要在 Bare 中使用 Gemini，请使用其他 Google 账号登录"
+  },
+  "8124": {
+    "en": "Errors",
+    "zh": "错误"
+  },
+  "8140": {
+    "en": "Warnings",
+    "zh": "警告"
+  },
+  "8194": {
+    "en": "Off",
+    "zh": "已关闭"
+  },
+  "8222": {
+    "en": "Retry",
+    "zh": "重试"
+  },
+  "8270": {
+    "en": "Add a site",
+    "zh": "添加网站"
+  },
+  "8303": {
+    "en": "Updates",
+    "zh": "更新"
+  },
+  "10077": {
+    "en": "Incognito App: $1",
+    "zh": "无痕模式应用：$1"
+  },
+  "10190": {
+    "en": "All $1 sites",
+    "zh": "所有 $1 个网站"
+  },
+  "10359": {
+    "en": "extension",
+    "zh": "扩展程序"
+  },
+  "10544": {
+    "en": "Updating",
+    "zh": "正在更新"
+  },
+  "10746": {
+    "en": "Ask about this page",
+    "zh": "针对此页面提问"
+  },
+  "10818": {
+    "en": "Dismiss",
+    "zh": "关闭"
+  },
+  "10950": {
+    "en": "Subject",
+    "zh": "主题"
+  },
+  "11071": {
+    "en": "Enabled",
+    "zh": "已启用"
+  },
+  "11188": {
+    "en": "Files",
+    "zh": "文件"
+  },
+  "11249": {
+    "en": "Tab hidden",
+    "zh": "标签页已隐藏"
+  },
+  "11574": {
+    "en": "Extensions not allowed on this site",
+    "zh": "此网站不允许使用扩展程序"
+  },
+  "13129": {
+    "en": "OK, got it",
+    "zh": "好的，知道了"
+  },
+  "13338": {
+    "en": "Login",
+    "zh": "登录"
+  },
+  "13502": {
+    "en": "Select files this site can read",
+    "zh": "选择此网站可读取的文件"
+  },
+  "35392": {
+    "en": "This page has been blocked by Bare",
+    "zh": "此页面已被 Bare 屏蔽"
+  },
+  "35396": {
+    "en": "Your changes will take effect the next time you relaunch Bare.",
+    "zh": "您的更改将在下次重新启动 Bare 时生效。"
+  },
+  "35397": {
+    "en": "Crash reporting is not available in Bare.",
+    "zh": "崩溃报告功能在 Bare 中不可用。"
+  },
+  "35398": {
+    "en": "Bare logo",
+    "zh": "Bare 徽标"
+  },
+  "35402": {
+    "en": "You're viewing a secure Bare page",
+    "zh": "您正在查看安全的 Bare 页面"
+  },
+  "35405": {
+    "en": "These pages are intended for use by Bare developers, and may not be actively maintained or tested. To enable them, navigate to <a href=\"$1\">chrome://chrome-urls</a>, click the button to enable debug pages, and then navigate to this page again.",
+    "zh": "这些页面仅供 Bare 开发者使用，可能未经过积极维护或测试。要启用这些页面，请访问 <a href=\"$1\">chrome://chrome-urls</a>，点击按钮以启用调试页面，然后再次访问此页面。"
+  },
+  "35945": {
+    "en": "Remove form suggestion from Bare?",
+    "zh": "要从 Bare 中移除表单建议吗？"
+  },
+  "35946": {
+    "en": "Remove credit card from Bare?",
+    "zh": "要从 Bare 中移除信用卡吗？"
+  },
+  "35947": {
+    "en": "Remove address from Bare?",
+    "zh": "要从 Bare 中移除地址吗？"
+  },
+  "35948": {
+    "en": "Remove home address from Bare autofill?",
+    "zh": "要从 Bare 自动填充中移除家庭地址吗？"
+  },
+  "35950": {
+    "en": "Remove work address from Bare autofill?",
+    "zh": "要从 Bare 自动填充中移除工作地址吗？"
+  },
+  "35952": {
+    "en": "Remove this info from Bare autofill?",
+    "zh": "要从 Bare 自动填充中移除此信息吗？"
+  },
+  "36193": {
+    "en": "Try searching in Bare Memory",
+    "zh": "尝试在 Bare 记忆中搜索"
+  },
+  "36243": {
+    "en": "Driver's licenses",
+    "zh": "驾驶证"
+  },
+  "36245": {
+    "en": "ID cards",
+    "zh": "身份证"
+  },
+  "36246": {
+    "en": "Passports",
+    "zh": "护照"
+  },
+  "36248": {
+    "en": "Known Traveler Numbers",
+    "zh": "已知旅客号码"
+  },
+  "36249": {
+    "en": "Redress numbers",
+    "zh": "申诉号码"
+  },
+  "36253": {
+    "en": "Shipments",
+    "zh": "货件"
+  },
+  "36294": {
+    "en": "Id",
+    "zh": "ID"
+  },
+  "36331": {
+    "en": "Date issued",
+    "zh": "签发日期"
+  },
+  "36846": {
+    "en": "Crashes",
+    "zh": "崩溃记录"
+  },
+  "36937": {
+    "en": "Bare will let you know when this page is ready. <a>Cancel</a>",
+    "zh": "此页面准备就绪后，Bare 会通知您。<a>取消</a>"
+  },
+  "36956": {
+    "en": "This site can’t be reached",
+    "zh": "无法访问此网站"
+  },
+  "37048": {
+    "en": "Pick a game",
+    "zh": "选择游戏"
+  },
+  "37049": {
+    "en": "Games",
+    "zh": "游戏"
+  },
+  "37050": {
+    "en": "Back to games",
+    "zh": "返回游戏列表"
+  },
+  "37051": {
+    "en": "Tap to flap",
+    "zh": "点按即可拍打翅膀"
+  },
+  "37052": {
+    "en": "Tap to jump",
+    "zh": "点按即可跳跃"
+  },
+  "37053": {
+    "en": "Drag to steer",
+    "zh": "拖动即可转向"
+  },
+  "37113": {
+    "en": "This ad used too many resources for your device, so Bare removed it.",
+    "zh": "此广告占用了您设备的过多资源，因此 Bare 已将其移除。"
+  },
+  "37180": {
+    "en": "search results",
+    "zh": "搜索结果"
+  },
+  "37214": {
+    "en": "You can ask questions like \"what ingredients were in that pasta recipe?\" Using question words like \"what\" or \"where\" helps Bare give you better answers. Or describe what you're looking for in a few words. As you visit more sites, you'll see more AI-powered results.",
+    "zh": "您可以提出诸如“那个意面食谱里有哪些配料？”的问题。使用“什么”或“哪里”等疑问词有助于 Bare 为您提供更准确的答案。您也可以用几个词描述您要查找的内容。随着您访问更多网站，您将看到更多 AI 赋能的结果。"
+  },
+  "37245": {
+    "en": "Tabs you delete from your Bare history will still show up in your comparison tables",
+    "zh": "您从 Bare 历史记录中删除的标签页仍会显示在对比表格中"
+  },
+  "37326": {
+    "en": "Your administrator can make changes to your profile and browser remotely, analyze information about the browser through reporting, and perform other necessary tasks. Activity on this device may also be managed outside of Bare. <a target=\"_blank\" href=\"$1\" aria-label=\"$2\">Learn more</a>",
+    "zh": "您的管理员可以远程更改您的个人资料和浏览器、通过报告分析浏览器相关信息，以及执行其他必要任务。此设备上的活动也可能会在 Bare 之外受到管理。<a target=\"_blank\" href=\"$1\" aria-label=\"$2\">了解详情</a>"
+  },
+  "37327": {
+    "en": "This browser is not managed by a company or other organization. Activity on this device may be managed outside of Bare. <a target=\"_blank\" href=\"$1\" aria-label=\"$2\">Learn more</a>",
+    "zh": "此浏览器不受公司或其他单位的管理。此设备上的活动可能会在 Bare 之外受到管理。<a target=\"_blank\" href=\"$1\" aria-label=\"$2\">了解详情</a>"
+  },
+  "37389": {
+    "en": "Applications",
+    "zh": "应用"
+  },
+  "37401": {
+    "en": "Your device username and Bare username",
+    "zh": "您的设备用户名和 Bare 用户名"
+  },
+  "37441": {
+    "en": "Bare Enterprise Connectors",
+    "zh": "Bare 企业连接器"
+  },
+  "37442": {
+    "en": "Your administrator has turned on Bare Enterprise Connectors on your browser. These connectors have access to some of your data.",
+    "zh": "您的管理员已在您的浏览器上开启 Bare 企业连接器。这些连接器可以访问您的部分数据。"
+  },
+  "37443": {
+    "en": "$1 has turned on Bare Enterprise Connectors on your browser. These connectors have access to some of your data.",
+    "zh": "$1 已在您的浏览器上开启 Bare 企业连接器。这些连接器可以访问您的部分数据。"
+  },
+  "37463": {
+    "en": "Bare Enterprise Core lets you manage browser policies, apps, and extensions from the cloud",
+    "zh": "借助 Bare Enterprise Core，您可以从云端管理浏览器政策、应用和扩展程序"
+  },
+  "37464": {
+    "en": "Try Bare Enterprise Core",
+    "zh": "试用 Bare Enterprise Core"
+  },
+  "37536": {
+    "en": "Delete your browsing history, cookies, cache, and more in Bare settings",
+    "zh": "在 Bare 设置中删除您的浏览历史记录、Cookie、缓存等"
+  },
+  "37538": {
+    "en": "Delete browsing data button, activate to delete your browsing history, cookies, cache, and more in Bare settings",
+    "zh": "“删除浏览数据”按钮，激活后可在 Bare 设置中删除您的浏览历史记录、Cookie、缓存等"
+  },
+  "37540": {
+    "en": "View and manage your passwords in Bare settings",
+    "zh": "在 Bare 设置中查看和管理您的密码"
+  },
+  "37542": {
+    "en": "Manage passwords button, activate to view and manage your passwords in Bare settings",
+    "zh": "“管理密码”按钮，激活后可在 Bare 设置中查看和管理您的密码"
+  },
+  "37544": {
+    "en": "Manage your payments and credit card info in Bare settings",
+    "zh": "在 Bare 设置中管理您的付款方式和信用卡信息"
+  },
+  "37546": {
+    "en": "Manage payment methods button, activate to manage your payments and credit card info in Bare settings",
+    "zh": "“管理付款方式”按钮，激活后可在 Bare 设置中管理您的付款方式和信用卡信息"
+  },
+  "37566": {
+    "en": "Go to Bare safety check",
+    "zh": "前往 Bare 安全检查"
+  },
+  "37567": {
+    "en": "Go to Bare safety check page in settings",
+    "zh": "前往设置中的 Bare 安全检查页面"
+  },
+  "37569": {
+    "en": "Go to Bare safety check button, activate to visit Bare safety check page in settings",
+    "zh": "“前往 Bare 安全检查”按钮，激活后可访问设置中的 Bare 安全检查页面"
+  },
+  "37591": {
+    "en": "Manage permissions and data stored across sites in Bare settings",
+    "zh": "在 Bare 设置中管理权限和跨网站存储的数据"
+  },
+  "37593": {
+    "en": "Manage site settings button, activate to manage permissions and data stored across sites in Bare settings",
+    "zh": "“管理网站设置”按钮，激活后可在 Bare 设置中管理权限和跨网站存储的数据"
+  },
+  "37642": {
+    "en": "Play Bare Dino game",
+    "zh": "玩 Bare 小恐龙游戏"
+  },
+  "37643": {
+    "en": "Play the Dino Run game in Bare",
+    "zh": "在 Bare 中玩小恐龙快跑游戏"
+  },
+  "37645": {
+    "en": "Play Bare Dino game button, activate to play the Dino Run game in Bare",
+    "zh": "“玩 Bare 小恐龙游戏”按钮，激活后可在 Bare 中玩小恐龙快跑游戏"
+  },
+  "37655": {
+    "en": "Manage your Bare settings",
+    "zh": "管理您的 Bare 设置"
+  },
+  "37657": {
+    "en": "Manage Bare settings button, activate to visit your Bare settings",
+    "zh": "“管理 Bare 设置”按钮，激活后可访问您的 Bare 设置"
+  },
+  "37662": {
+    "en": "View your Bare history",
+    "zh": "查看您的 Bare 历史记录"
+  },
+  "37663": {
+    "en": "View and manage your browsing history in Bare settings",
+    "zh": "在 Bare 设置中查看和管理您的浏览历史记录"
+  },
+  "37665": {
+    "en": "View your Bare history button, activate to view and manage your browsing history in Bare settings",
+    "zh": "“查看您的 Bare 历史记录”按钮，激活后可在 Bare 设置中查看和管理您的浏览历史记录"
+  },
+  "37671": {
+    "en": "Personalize your accessibility tools in Bare settings",
+    "zh": "在 Bare 设置中个性化设置您的无障碍工具"
+  },
+  "37673": {
+    "en": "Manage accessibility settings button, activate to personalize your accessibility tools in Bare settings",
+    "zh": "“管理无障碍设置”按钮，激活后可在 Bare 设置中个性化设置您的无障碍工具"
+  },
+  "37720": {
+    "en": "Opens in side panel",
+    "zh": "在侧边栏中打开"
+  },
+  "37781": {
+    "en": "Markdown",
+    "zh": "Markdown"
+  },
+  "37813": {
+    "en": "Resume your journey to see relevant activity in your Bare history",
+    "zh": "继续浏览足迹，在 Bare 历史记录中查看相关活动"
+  },
+  "37815": {
+    "en": "Resume your journey button, press Enter to resume your journey and see relevant activity in your Bare history",
+    "zh": "“继续浏览足迹”按钮，按 Enter 键即可继续浏览足迹并在 Bare 历史记录中查看相关活动"
+  },
+  "37859": {
+    "en": "Search $1",
+    "zh": "搜索 $1"
+  },
+  "38020": {
+    "en": "You just entered your password on a deceptive site. To secure your accounts, Bare recommends checking your saved passwords.",
+    "zh": "您刚刚在欺诈性网站上输入了密码。为了确保您的账号安全，Bare 建议您检查已保存的密码。"
+  },
+  "38052": {
+    "en": "Allowed",
+    "zh": "已允许"
+  },
+  "38054": {
+    "en": "Not allowed",
+    "zh": "不允许"
+  },
+  "38133": {
+    "en": "Bare can help you protect your Google Account and change your password.",
+    "zh": "Bare 可以帮助您保护 Google 账号并更改密码。"
+  },
+  "38134": {
+    "en": "You just entered your password on a deceptive site. Bare can help. To change your password and notify Google that your account may be at risk, click Protect Account.",
+    "zh": "您刚刚在欺诈性网站上输入了密码。Bare 可以为您提供帮助。要更改密码并通知 Google 您的账号可能存在风险，请点击“保护账号”。"
+  },
+  "38135": {
+    "en": "You could lose access to your organization's account or experience identity theft. Bare recommends changing your password now.",
+    "zh": "您可能会失去对单位账号的访问权限或遭遇身份盗窃。Bare 建议您立即更改密码。"
+  },
+  "38136": {
+    "en": "You could lose access to your $1 account or experience identity theft. Bare recommends changing your password now.",
+    "zh": "您可能会失去对 $1 账号的访问权限或遭遇身份盗窃。Bare 建议您立即更改密码。"
+  },
+  "38150": {
+    "en": "Serial Number",
+    "zh": "序列号"
+  },
+  "38288": {
+    "en": "When you use a password, Bare warns you if it has been published online. When doing this, your passwords and usernames are encrypted, so they can’t be read by anyone, including Google.",
+    "zh": "当您使用密码时，如果该密码已在网上泄露，Bare 会向您发出警告。在此过程中，您的密码和用户名会经过加密，因此任何人都无法读取，包括 Google 在内。"
+  },
+  "38300": {
+    "en": "Passkey • your Bare Profile",
+    "zh": "通行密钥 • 您的 Bare 个人资料"
+  },
+  "38646": {
+    "en": "Bare thinks you don't want notifications from this site. So, requests are hidden to reduce interruptions.",
+    "zh": "Bare 认为您不希望收到此网站的通知，因此已隐藏相关请求以减少干扰。"
+  },
+  "38648": {
+    "en": "Bare thinks you don't want to use your location on this site. So, requests are hidden to reduce interruptions.",
+    "zh": "Bare 认为您不希望在此网站上使用您的位置信息，因此已隐藏相关请求以减少干扰。"
+  },
+  "38708": {
+    "en": "Don't allow",
+    "zh": "不允许"
+  },
+  "38813": {
+    "en": "camera",
+    "zh": "摄像头"
+  },
+  "38921": {
+    "en": "Ignored because the machine is not enrolled with Bare Browser Cloud Management.",
+    "zh": "由于该设备未注册 Bare 浏览器云端管理，因此已忽略。"
+  },
+  "39014": {
+    "en": "Machine policies",
+    "zh": "计算机政策"
+  },
+  "39104": {
+    "en": "This policy cannot be set at the Bare profile level and will be ignored.",
+    "zh": "此政策无法在 Bare 个人资料层级设置，将被忽略。"
+  },
+  "39105": {
+    "en": "This policy is ignored because the user is unaffiliated. For this policy to be applied, the Bare browser and profile must be managed through the Admin console by the same organization.",
+    "zh": "由于用户未关联任何单位，因此系统会忽略此政策。要应用此政策，Bare 浏览器和个人资料必须由同一个单位通过管理控制台进行管理。"
+  },
+  "39127": {
+    "en": "Sort",
+    "zh": "排序"
+  },
+  "40066": {
+    "en": "An application is stopping Bare from safely connecting to this site",
+    "zh": "某个应用正在阻止 Bare 安全地连接到此网站"
+  },
+  "40098": {
+    "en": "To establish a secure connection, your clock needs to be set correctly. This is because the certificates that websites use to identify themselves are only valid for specific periods of time. Since your device's clock is incorrect, Bare cannot verify these certificates.",
+    "zh": "要建立安全连接，必须正确设置您的时钟。这是因为网站用来证明自己身份的证书只在特定时间段内有效。由于您设备的时钟有误，Bare 无法验证这些证书。"
+  },
+  "40109": {
+    "en": "$1 normally uses encryption to protect your information. When Bare tried to connect to $1 this time, the website sent back unusual and incorrect credentials. This may happen when an attacker is trying to pretend to be $1, or a Wi-Fi sign-in screen has interrupted the connection. Your information is still secure because Bare stopped the connection before any data was exchanged.",
+    "zh": "$1 通常会使用加密技术来保护您的信息。此次 Bare 尝试连接到 $1 时，该网站发回了异常且不正确的凭据。这可能是因为有攻击者试图冒充 $1，或者 WLAN 登录界面中断了连接。您的信息仍是安全的，因为 Bare 在交换任何数据之前便已停止了连接。"
+  },
+  "40110": {
+    "en": "You cannot visit $1 right now because the website sent scrambled credentials that Bare cannot process. Network errors and attacks are usually temporary, so this page will probably work later.",
+    "zh": "您目前无法访问 $1，因为该网站发送了 Bare 无法处理的加密凭据。网络错误和攻击通常是暂时的，因此该页面稍后应该能恢复正常。"
+  },
+  "40116": {
+    "en": "Attackers on the site you tried visiting might install harmful software that steals or deletes things like your passwords, photos, messages, or credit card numbers. Bare strongly recommends going back to safety. <a href=\"#\" id=\"learn-more-link\">Learn more about this warning</a>",
+    "zh": "您尝试访问的网站上的攻击者可能会安装有害软件，从而窃取或删除您的密码、照片、信息或信用卡号等内容。Bare 强烈建议您返回安全页面。<a href=\"#\" id=\"learn-more-link\">详细了解此警告</a>"
+  },
+  "40120": {
+    "en": "<a href=\"#\" id=\"enhanced-protection-link\">Turn on enhanced protection</a> to get Bare's highest level of security",
+    "zh": "<a href=\"#\" id=\"enhanced-protection-link\">开启增强型保护功能</a>，以获得 Bare 提供的最高级别安全保护"
+  },
+  "40121": {
+    "en": "Attackers on the site you tried visiting might trick you into installing harmful software that affects the way you browse — for example, by changing your homepage or showing you extra ads on sites you visit. Bare strongly recommends going back to safety to avoid harm. <a href=\"#\" id=\"learn-more-link\">Learn more about this warning</a>",
+    "zh": "您尝试访问的网站上的攻击者可能会诱骗您安装有害软件，从而影响您的浏览方式，例如更改您的主页或在您访问的网站上显示额外广告。Bare 强烈建议您返回安全页面，以免遭受损害。<a href=\"#\" id=\"learn-more-link\">详细了解此警告</a>"
+  },
+  "40124": {
+    "en": "Attackers on the site you tried visiting might trick you into installing software or revealing things like your passwords, phone, or credit card numbers. Bare strongly recommends going back to safety. <a href=\"#\" id=\"learn-more-link\">Learn more about this warning</a>",
+    "zh": "您尝试访问的网站上的攻击者可能会诱骗您安装软件或泄露您的密码、电话号码或信用卡号等信息。Bare 强烈建议您返回安全页面。<a href=\"#\" id=\"learn-more-link\">详细了解此警告</a>"
+  },
+  "40137": {
+    "en": "Show More",
+    "zh": "显示更多"
+  },
+  "40138": {
+    "en": "Show Less",
+    "zh": "收起"
+  },
+  "40146": {
+    "en": "<h4>Step 1: Sign in to the portal</h4>\n    <p>Wi-Fi networks at places like cafes or airports need you to sign in. To see the sign-in page, visit a page that uses <code>http://</code>.</p>\n    <ol>\n    <li>Go to any website starting with <code>http://</code>, like <a href=\"http://example.com\" target=\"_blank\">http://example.com</a>.</li>\n    <li>On the sign-in page that opens, sign in to use the internet.</li>\n    </ol>\n    <h4>Step 2: Open the page in Incognito mode (computer only)</h4>\n    <p>Open the page you were visiting in an Incognito window.</p>\n    <p>If the page opens, a Bare extension isn't working right. To fix the error, turn off the extension.</p>\n    <h4>Step 3: Update your operating system</h4>\n    <p>Make sure your device is up-to-date.</p>\n    <h4>Step 4: Temporarily turn off your antivirus</h4>\n    <p>You'll see this error if you have antivirus software that provides \"HTTPS protection\" or \"HTTPS scanning.\" The antivirus is preventing Bare from providing security.</p>\n    <p>To fix the problem, turn off your antivirus software. If the page works after turning off the software, turn off this software when you use secure sites.</p>\n    <p>Remember to turn your antivirus program back on when you're done.</p>\n    <h4>Step 5: Get extra help</h4>\n    <p>If you still see the error, contact the website owner.</p>",
+    "zh": "<h4>第 1 步：登录门户</h4>\n    <p>咖啡馆或机场等场所的 WLAN 网络需要您先登录。要查看登录页面，请访问使用 <code>http://</code> 的网页。</p>\n    <ol>\n    <li>转到任意以 <code>http://</code> 开头的网站，例如 <a href=\"http://example.com\" target=\"_blank\">http://example.com</a>。</li>\n    <li>在打开的登录页面上登录以使用互联网。</li>\n    </ol>\n    <h4>第 2 步：在无痕模式下打开该页面（仅限计算机）</h4>\n    <p>在无痕式窗口中打开您之前访问的页面。</p>\n    <p>如果该页面能够打开，说明某个 Bare 扩展程序无法正常工作。要修复此错误，请停用该扩展程序。</p>\n    <h4>第 3 步：更新您的操作系统</h4>\n    <p>确保您的设备已更新到最新版本。</p>\n    <h4>第 4 步：暂时关闭防病毒软件</h4>\n    <p>如果您使用的防病毒软件提供“HTTPS 保护”或“HTTPS 扫描”功能，就会看到此错误。该防病毒软件导致 Bare 无法提供安全保护。</p>\n    <p>要解决此问题，请关闭您的防病毒软件。如果在关闭该软件后页面可以正常打开，请在使用安全网站时关闭该软件。</p>\n    <p>完成后，请记得重新开启您的防病毒程序。</p>\n    <h4>第 5 步：获取更多帮助</h4>\n    <p>如果您仍然看到此错误，请联系网站所有者。</p>"
+  },
+  "40155": {
+    "en": "Proceed",
+    "zh": "继续"
+  },
+  "40160": {
+    "en": "This problem happens because of a certificate you or someone else installed on your device. The certificate is known to be used to monitor and intercept networks, and is not trusted by Bare. While some legitimate cases for monitoring do exist, like on a school or company network, Bare wants to make sure you're aware it's happening, even if you can't stop it. Monitoring may happen in any browser or application that accesses the web.",
+    "zh": "出现此问题是因为您或其他人在您的设备上安装了某个证书。已知该证书可用于监控和拦截网络，且不受 Bare 信任。尽管确实存在一些合理的监控情况（例如在学校或公司网络上），但 Bare 希望确保您了解这一情况（即使您无法阻止）。任何访问网络的浏览器或应用都可能会受到监控。"
+  },
+  "40178": {
+    "en": "You usually connect to this site securely, but Bare couldn't use a secure connection this time. An attacker might be trying to eavesdrop or modify your network connection. <a href=\"#\" id=\"learn-more-link\">Learn more about this warning</a>",
+    "zh": "您通常会安全地连接到此网站，但 Bare 此次无法使用安全连接。可能有攻击者试图窃听或修改您的网络连接。<a href=\"#\" id=\"learn-more-link\">详细了解此警告</a>"
+  },
+  "40179": {
+    "en": "You usually connect to sites securely, but Bare couldn't use a secure connection this time. An attacker might be trying to eavesdrop or modify your network connection. <a href=\"#\" id=\"learn-more-link\">Learn more about this warning</a>",
+    "zh": "您通常会安全地连接到网站，但 Bare 此次无法使用安全连接。可能有攻击者试图窃听或修改您的网络连接。<a href=\"#\" id=\"learn-more-link\">详细了解此警告</a>"
+  },
+  "40202": {
+    "en": "Bare just flagged a website you were trying to visit. Help us improve these warnings by taking a 1-minute survey.",
+    "zh": "Bare 刚刚标记了您尝试访问的网站。参加 1 分钟的调查问卷，帮助我们改进这些警告。"
+  },
+  "40221": {
+    "en": "intrusive ads",
+    "zh": "侵扰性广告"
+  },
+  "40224": {
+    "en": "augmented reality",
+    "zh": "增强现实"
+  },
+  "40228": {
+    "en": "automatic full screen",
+    "zh": "自动全屏"
+  },
+  "40230": {
+    "en": "automatic picture-in-picture",
+    "zh": "自动画中画"
+  },
+  "40232": {
+    "en": "background sync",
+    "zh": "后台同步"
+  },
+  "40233": {
+    "en": "Bluetooth devices",
+    "zh": "蓝牙设备"
+  },
+  "40234": {
+    "en": "bluetooth devices",
+    "zh": "蓝牙设备"
+  },
+  "40236": {
+    "en": "bluetooth scanning",
+    "zh": "蓝牙扫描"
+  },
+  "40241": {
+    "en": "camera use & movement",
+    "zh": "摄像头使用和移动"
+  },
+  "40249": {
+    "en": "clipboard",
+    "zh": "剪贴板"
+  },
+  "40251": {
+    "en": "cookies and site data",
+    "zh": "Cookie 和网站数据"
+  },
+  "40253": {
+    "en": "third-party sign-in",
+    "zh": "第三方登录"
+  },
+  "40255": {
+    "en": "hand tracking",
+    "zh": "手部跟踪"
+  },
+  "40257": {
+    "en": "your device use",
+    "zh": "您的设备使用情况"
+  },
+  "40259": {
+    "en": "javascript",
+    "zh": "JavaScript"
+  },
+  "40263": {
+    "en": "Microphone",
+    "zh": "麦克风"
+  },
+  "40269": {
+    "en": "motion and light sensors",
+    "zh": "动作传感器和光线传感器"
+  },
+  "40271": {
+    "en": "motion sensors",
+    "zh": "动作传感器"
+  },
+  "40275": {
+    "en": "notifications",
+    "zh": "通知"
+  },
+  "40277": {
+    "en": "pop-ups and redirects",
+    "zh": "弹出式窗口和重定向"
+  },
+  "40279": {
+    "en": "protected content IDs",
+    "zh": "受保护的内容 ID"
+  },
+  "40281": {
+    "en": "sound",
+    "zh": "声音"
+  },
+  "40282": {
+    "en": "USB devices",
+    "zh": "USB 设备"
+  },
+  "40285": {
+    "en": "virtual reality",
+    "zh": "虚拟现实"
+  },
+  "40287": {
+    "en": "embedded content",
+    "zh": "嵌入式内容"
+  },
+  "40289": {
+    "en": "file editing",
+    "zh": "文件编辑"
+  },
+  "40291": {
+    "en": "local network",
+    "zh": "本地网络"
+  },
+  "40293": {
+    "en": "apps on device",
+    "zh": "设备上的应用"
+  },
+  "40295": {
+    "en": "window management",
+    "zh": "窗口管理"
+  },
+  "40296": {
+    "en": "Serial ports",
+    "zh": "串行端口"
+  },
+  "40297": {
+    "en": "serial ports",
+    "zh": "串行端口"
+  },
+  "40298": {
+    "en": "HID devices",
+    "zh": "HID 设备"
+  },
+  "40345": {
+    "en": "When on, Bare will share relevant tabs in this window to help you get more relevant responses.",
+    "zh": "开启后，Bare 将共享此窗口中的相关标签页，以帮助您获得更相关的回答。"
+  },
+  "40351": {
+    "en": "Bare will share relevant open tabs in each new thread to get better responses. Learn more about",
+    "zh": "Bare 将在每个新会话中共享相关打开的标签页，以获取更优质的回答。详细了解"
+  },
+  "40396": {
+    "en": "This server could not prove that it is <strong>$1</strong> because it is using a security certificate that is not trusted by Bare or your system configuration for web traffic encryption. This may be caused by a misconfiguration, or an attacker intercepting your connection.",
+    "zh": "此服务器无法证明它是 <strong>$1</strong>，因为它使用的安全证书不受 Bare 或您系统的网络流量加密配置信任。这可能是由配置错误或攻击者拦截您的连接导致的。"
+  },
+  "40419": {
+    "en": "You asked to visit this site. Your parents can reply in Family Link.",
+    "zh": "您已请求访问此网站。您的家长可以在 Family Link 中回复。"
+  },
+  "40421": {
+    "en": "We could not reach your parents at the moment. Please try again.",
+    "zh": "目前无法联系您的家长，请重试。"
+  },
+  "40437": {
+    "en": "Back",
+    "zh": "返回"
+  },
+  "40551": {
+    "en": "Command Line",
+    "zh": "命令行"
+  },
+  "40615": {
+    "en": "Bare is out of date",
+    "zh": "Bare 已过时"
+  },
+  "40616": {
+    "en": "To share tab groups, update Bare",
+    "zh": "要共享标签页组，请更新 Bare"
+  },
+  "40617": {
+    "en": "To join this tab group, update Bare",
+    "zh": "要加入此标签页组，请更新 Bare"
+  },
+  "40668": {
+    "en": "The \"$1\" tab group is no longer available",
+    "zh": "“$1”标签页组已不再可用"
+  },
+  "40697": {
+    "en": "Open in new tab",
+    "zh": "在新标签页中打开"
+  },
+  "40820": {
+    "en": "Show",
+    "zh": "显示"
+  },
+  "40824": {
+    "en": "Turn off",
+    "zh": "关闭"
+  },
+  "47027": {
+    "en": "$1 from $2",
+    "zh": "来自 $2 的 $1"
+  },
+  "47072": {
+    "en": "Install \"$1\"",
+    "zh": "安装“$1”"
+  },
+  "47094": {
+    "en": "($1)",
+    "zh": "（$1）"
+  },
+  "47397": {
+    "en": "Choose Files",
+    "zh": "选择文件"
+  },
+  "47405": {
+    "en": "mm",
+    "zh": "毫米"
+  },
+  "47463": {
+    "en": "Normal",
+    "zh": "正常"
+  },
+  "47475": {
+    "en": "Download",
+    "zh": "下载"
+  },
+  "47540": {
+    "en": "Country / Region",
+    "zh": "国家/地区"
+  },
+  "47549": {
+    "en": "Postal code",
+    "zh": "邮政编码"
+  },
+  "47550": {
+    "en": "ZIP code",
+    "zh": "邮政编码"
+  },
+  "47559": {
+    "en": "Parish",
+    "zh": "教区"
+  },
+  "47560": {
+    "en": "Prefecture",
+    "zh": "都道府县"
+  },
+  "47569": {
+    "en": "You must provide a ZIP code, for example $1. Don't know your ZIP code? Find it out $2here$3.",
+    "zh": "您必须提供邮政编码，例如 $1。不知道您的邮政编码？请$2点击此处$3查询。"
+  },
+  "47570": {
+    "en": "You must provide a ZIP code, for example $1.",
+    "zh": "您必须提供邮政编码，例如 $1。"
+  },
+  "47575": {
+    "en": "This ZIP code format is not recognized. Example of a valid ZIP code: $1. Don't know your ZIP code? Find it out $2here$3.",
+    "zh": "无法识别此邮政编码格式。有效邮政编码示例：$1。不知道您的邮政编码？请$2点击此处$3查询。"
+  },
+  "47577": {
+    "en": "This ZIP code format is not recognized.",
+    "zh": "无法识别此邮政编码格式。"
+  },
+  "47580": {
+    "en": "This ZIP code does not appear to match the rest of this address. Don't know your ZIP code? Find it out $1here$2.",
+    "zh": "此邮政编码似乎与该地址的其余部分不匹配。不知道您的邮政编码？请$1点击此处$2查询。"
+  },
+  "47581": {
+    "en": "This ZIP code does not appear to match the rest of this address.",
+    "zh": "此邮政编码似乎与该地址的其余部分不匹配。"
+  },
+  "51038": {
+    "en": "Person icon",
+    "zh": "人物图标"
+  },
+  "51055": {
+    "en": "open",
+    "zh": "打开"
+  },
+  "51057": {
+    "en": "select",
+    "zh": "选择"
+  },
+  "51061": {
+    "en": "application",
+    "zh": "应用程序"
+  },
+  "51067": {
+    "en": "caption",
+    "zh": "说明文字"
+  },
+  "51069": {
+    "en": "color picker",
+    "zh": "颜色选择器"
+  },
+  "51074": {
+    "en": "deletion",
+    "zh": "删除"
+  },
+  "51094": {
+    "en": "bibliography",
+    "zh": "参考书目"
+  },
+  "51095": {
+    "en": "bibliography reference",
+    "zh": "参考文献"
+  },
+  "51104": {
+    "en": "endnotes",
+    "zh": "尾注"
+  },
+  "51116": {
+    "en": "notice",
+    "zh": "通知"
+  },
+  "51118": {
+    "en": "page footer",
+    "zh": "页脚"
+  },
+  "51123": {
+    "en": "prologue",
+    "zh": "序言"
+  },
+  "51136": {
+    "en": "footer",
+    "zh": "页脚"
+  },
+  "51142": {
+    "en": "heading",
+    "zh": "标题"
+  },
+  "51147": {
+    "en": "log",
+    "zh": "日志"
+  },
+  "51150": {
+    "en": "marquee",
+    "zh": "跑马灯"
+  },
+  "51152": {
+    "en": "menu",
+    "zh": "菜单"
+  },
+  "51157": {
+    "en": "navigation",
+    "zh": "导航"
+  },
+  "51169": {
+    "en": "search",
+    "zh": "搜索"
+  },
+  "51177": {
+    "en": "status",
+    "zh": "状态"
+  },
+  "51188": {
+    "en": "time",
+    "zh": "时间"
+  },
+  "51191": {
+    "en": "toolbar",
+    "zh": "工具栏"
+  },
+  "51192": {
+    "en": "tooltip",
+    "zh": "工具提示"
+  },
+  "51193": {
+    "en": "tree",
+    "zh": "树状图"
+  },
+  "51196": {
+    "en": "url",
+    "zh": "网址"
+  },
+  "51242": {
+    "en": "Day",
+    "zh": "天"
+  },
+  "51246": {
+    "en": "mute",
+    "zh": "静音"
+  },
+  "51247": {
+    "en": "unmute",
+    "zh": "取消静音"
+  },
+  "51248": {
+    "en": "play",
+    "zh": "播放"
+  },
+  "51249": {
+    "en": "pause",
+    "zh": "暂停"
+  },
+  "51253": {
+    "en": "exit full screen",
+    "zh": "退出全屏"
+  },
+  "51256": {
+    "en": "exit picture-in-picture",
+    "zh": "退出画中画"
+  },
+  "51274": {
+    "en": "more options",
+    "zh": "更多选项"
+  },
+  "51291": {
+    "en": "{SECONDS, plural, =1 {1 second} other {# seconds}}",
+    "zh": "{SECONDS, plural, =1 {1 秒} other {# 秒}}"
+  },
+  "51294": {
+    "en": "{MINUTES, plural, =1 {1 minute} other {# minutes}}",
+    "zh": "{MINUTES, plural, =1 {1 分钟} other {# 分钟}}"
+  },
+  "51305": {
+    "en": "{SECONDS, plural, =1 {1 second left} other {# seconds left}}",
+    "zh": "{SECONDS, plural, =1 {还剩 1 秒} other {还剩 # 秒}}"
+  },
+  "51307": {
+    "en": "{MINUTES, plural, =1 {1 minute left} other {# minutes left}}",
+    "zh": "{MINUTES, plural, =1 {还剩 1 分钟} other {还剩 # 分钟}}"
+  },
+  "51313": {
+    "en": "{SECONDS, plural, =1 {1 second ago} other {# seconds ago}}",
+    "zh": "{SECONDS, plural, =1 {1 秒前} other {# 秒前}}"
+  },
+  "51339": {
+    "en": "NEW",
+    "zh": "新"
+  },
+  "51411": {
+    "en": "Ins",
+    "zh": "Ins"
+  },
+  "51413": {
+    "en": "Del",
+    "zh": "Del"
+  },
+  "51451": {
+    "en": "$1 B/s",
+    "zh": "$1 B/s"
+  },
+  "51452": {
+    "en": "$1 KB/s",
+    "zh": "$1 KB/s"
+  },
+  "51453": {
+    "en": "$1 MB/s",
+    "zh": "$1 MB/s"
+  },
+  "51454": {
+    "en": "$1 GB/s",
+    "zh": "$1 GB/s"
+  },
+  "51455": {
+    "en": "$1 TB/s",
+    "zh": "$1 TB/s"
+  },
+  "51456": {
+    "en": "$1 PB/s",
+    "zh": "$1 PB/s"
+  }
+}

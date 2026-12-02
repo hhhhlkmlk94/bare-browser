@@ -1,0 +1,201 @@
+name: Build Bare Browser zh-cn (arm64-v8a)
+
+on:
+  push:
+    branches:
+      - zh-cn
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Localize, verify and sign Bare Browser APK (arm64-v8a)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+
+      - name: Verify signing secrets
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          for var in KEYSTORE_BASE64 KEYSTORE_PASSWORD KEY_ALIAS KEY_PASSWORD; do
+            if [ -z "${!var:-}" ]; then
+              echo "::error::Required secret $var is empty"
+              exit 1
+            fi
+          done
+          printf '%s' "$KEYSTORE_BASE64" | tr -d '[:space:]' | base64 -d > "$RUNNER_TEMP/verify.jks"
+          keytool -list -keystore "$RUNNER_TEMP/verify.jks" -storepass "$KEYSTORE_PASSWORD" -alias "$KEY_ALIAS" > /dev/null
+          rm -f "$RUNNER_TEMP/verify.jks"
+          echo "Signing keystore verified OK."
+
+      - name: Run Python code checks and unit tests
+        run: |
+          set -euo pipefail
+          python3 -m py_compile tools/localize-apk.py tools/test_localize_apk.py tools/version.py
+          python3 -m unittest discover -s tools -p "test_*.py" -v
+
+      - name: Read app metadata
+        id: meta
+        run: |
+          VERSION=$(python3 tools/version.py name)
+          UPSTREAM_TAG=$(python3 tools/version.py tag)
+          GIT_SHA=$(git rev-parse --short HEAD)
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "upstream_tag=$UPSTREAM_TAG" >> "$GITHUB_OUTPUT"
+          echo "git_sha=$GIT_SHA" >> "$GITHUB_OUTPUT"
+          echo "tag=v${VERSION}-zh-cn-${GIT_SHA}" >> "$GITHUB_OUTPUT"
+
+      - name: Download upstream Bare arm64-v8a APK and verify SHA-256
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          UPSTREAM_APK="Bare-${{ steps.meta.outputs.version }}-arm64-v8a.apk"
+          mkdir -p "$RUNNER_TEMP/upstream"
+          gh release download "${{ steps.meta.outputs.upstream_tag }}" \
+            --repo BareBrowser/bare-browser \
+            --pattern "$UPSTREAM_APK" \
+            --pattern "SHA256SUMS.txt" \
+            --dir "$RUNNER_TEMP/upstream" \
+            --clobber
+          (cd "$RUNNER_TEMP/upstream" && grep "  ${UPSTREAM_APK}$" SHA256SUMS.txt | sha256sum -c -)
+
+      - name: Patch APK resources with Simplified Chinese translations
+        run: |
+          set -euo pipefail
+          UPSTREAM_APK="$RUNNER_TEMP/upstream/Bare-${{ steps.meta.outputs.version }}-arm64-v8a.apk"
+          python3 tools/localize-apk.py \
+            --input-apk "$UPSTREAM_APK" \
+            --output-apk "$RUNNER_TEMP/bare-zh-raw.apk" \
+            --translations-dir localization/zh-cn
+
+          AAPT2=$(find "${ANDROID_HOME:-$ANDROID_SDK_ROOT}/build-tools" -name aapt2 -type f | sort -V | tail -n 1)
+          if [ -z "$AAPT2" ]; then
+            echo "::error::aapt2 not found under Android SDK build-tools"
+            exit 1
+          fi
+          "$AAPT2" dump strings "$RUNNER_TEMP/bare-zh-raw.apk" | grep -E "无痕模式|深色 AMOLED|广告拦截" | head -n 10
+
+      - name: Zipalign and sign arm64-v8a Release APK
+        id: apk
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          ZIPALIGN=$(find "${ANDROID_HOME:-$ANDROID_SDK_ROOT}/build-tools" -name zipalign -type f | sort -V | tail -n 1)
+          APKSIGNER=$(find "${ANDROID_HOME:-$ANDROID_SDK_ROOT}/build-tools" -name apksigner -type f | sort -V | tail -n 1)
+          if [ -z "$ZIPALIGN" ] || [ -z "$APKSIGNER" ]; then
+            echo "::error::zipalign or apksigner not found under Android SDK build-tools"
+            exit 1
+          fi
+
+          mkdir -p dist
+          OUT_NAME="BareBrowser-zh-cn-v${{ steps.meta.outputs.version }}-arm64-v8a.apk"
+          OUT_APK="dist/${OUT_NAME}"
+
+          "$ZIPALIGN" -p -f 4 "$RUNNER_TEMP/bare-zh-raw.apk" "$OUT_APK"
+          rm -f "$RUNNER_TEMP/bare-zh-raw.apk" "$RUNNER_TEMP/upstream/"*.apk
+
+          KEYSTORE_PATH="$RUNNER_TEMP/release.jks"
+          printf '%s' "$KEYSTORE_BASE64" | tr -d '[:space:]' | base64 -d > "$KEYSTORE_PATH"
+          "$APKSIGNER" sign \
+            --ks "$KEYSTORE_PATH" \
+            --ks-key-alias "$KEY_ALIAS" \
+            --ks-pass env:KEYSTORE_PASSWORD \
+            --key-pass env:KEY_PASSWORD \
+            --v1-signing-enabled false \
+            --v2-signing-enabled true \
+            --v3-signing-enabled true \
+            "$OUT_APK"
+          rm -f "$KEYSTORE_PATH"
+
+          echo "apk_path=$OUT_APK" >> "$GITHUB_OUTPUT"
+          echo "apk_name=$OUT_NAME" >> "$GITHUB_OUTPUT"
+
+      - name: Verify APK alignment, signature and arm64-v8a packaging
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+        run: |
+          set -euo pipefail
+          OUT_APK="${{ steps.apk.outputs.apk_path }}"
+          ZIPALIGN=$(find "${ANDROID_HOME:-$ANDROID_SDK_ROOT}/build-tools" -name zipalign -type f | sort -V | tail -n 1)
+          APKSIGNER=$(find "${ANDROID_HOME:-$ANDROID_SDK_ROOT}/build-tools" -name apksigner -type f | sort -V | tail -n 1)
+
+          "$ZIPALIGN" -c -p 4 "$OUT_APK"
+          echo "zipalign verification passed."
+
+          "$APKSIGNER" verify --verbose --print-certs "$OUT_APK" | tee "$RUNNER_TEMP/apk-certs.txt"
+          printf '%s' "$KEYSTORE_BASE64" | tr -d '[:space:]' | base64 -d > "$RUNNER_TEMP/verify.jks"
+          EXPECTED_SHA256=$(keytool -list -v -keystore "$RUNNER_TEMP/verify.jks" -storepass "$KEYSTORE_PASSWORD" -alias "$KEY_ALIAS" 2>/dev/null \
+            | sed -n -E 's/.*SHA-?256: //p' | head -n 1 | tr '[:lower:]' '[:upper:]' | tr -d '[:space:]:')
+          rm -f "$RUNNER_TEMP/verify.jks"
+          ACTUAL_SHA256=$(sed -n 's/.*SHA-256 digest: //p' "$RUNNER_TEMP/apk-certs.txt" | head -n 1 | tr '[:lower:]' '[:upper:]' | tr -d '[:space:]:')
+          if [ -z "$EXPECTED_SHA256" ] || [ "$EXPECTED_SHA256" != "$ACTUAL_SHA256" ]; then
+            echo "::error::APK signing certificate SHA-256 mismatch: expected=$EXPECTED_SHA256 actual=$ACTUAL_SHA256"
+            exit 1
+          fi
+
+          unzip -l "$OUT_APK" | grep "lib/" || true
+          if unzip -l "$OUT_APK" | grep -E "lib/(armeabi-v7a|x86|x86_64)/" >/dev/null; then
+            echo "::error::Unexpected non-arm64-v8a ABI libraries found in APK!"
+            exit 1
+          fi
+          ls -lh "$OUT_APK"
+          sha256sum "$OUT_APK"
+
+      - name: Upload release APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.apk.outputs.apk_name }}
+          path: ${{ steps.apk.outputs.apk_path }}
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG="${{ steps.meta.outputs.tag }}"
+          VERSION="${{ steps.meta.outputs.version }}"
+          APK="${{ steps.apk.outputs.apk_path }}"
+          SHA256=$(sha256sum "$APK" | awk '{print $1}')
+
+          NOTES=$(cat <<EOF
+          ## Bare Browser v${VERSION} 简体中文版 (arm64-v8a)
+
+          - 基于上游 [BareBrowser/bare-browser](https://github.com/BareBrowser/bare-browser) \`${{ steps.meta.outputs.upstream_tag }}\` 官方 \`arm64-v8a\` APK（已校验上游 SHA-256）
+          - 已将新增及重构的 Bare 设置、菜单、备份、隐私控制、无痕锁、离线游戏及 \`zh-CN.pak\` 条目补充完整简体中文资源
+          - 架构：仅 \`arm64-v8a\`
+          - 签名：已使用通用发行签名证书完成 v2/v3 签名，并通过 \`zipalign -c -p 4\` 与 \`apksigner verify\` 校验
+          - APK SHA-256：\`${SHA256}\`
+          EOF
+          )
+
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$APK" --clobber
+            gh release edit "$TAG" --notes "$NOTES"
+          else
+            gh release create "$TAG" "$APK" \
+              --target "$GITHUB_SHA" \
+              --title "Bare Browser v${VERSION} 简体中文版 (arm64-v8a)" \
+              --notes "$NOTES"
+          fi

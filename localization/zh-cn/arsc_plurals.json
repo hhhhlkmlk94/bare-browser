@@ -1,0 +1,65 @@
+[
+  {
+    "idx": 48,
+    "one": "%1$s in use, %2$d task",
+    "other": "%1$s in use, %2$d tasks",
+    "zh_one": "%1$s 正在使用，%2$d 项任务",
+    "zh_other": "%1$s 正在使用，%2$d 项任务"
+  },
+  {
+    "idx": 49,
+    "one": "%d open tab",
+    "other": "%d open tabs",
+    "zh_one": "%d 个打开的标签页",
+    "zh_other": "%d 个打开的标签页"
+  },
+  {
+    "idx": 50,
+    "one": "%d private tab",
+    "other": "%d private tabs",
+    "zh_one": "%d 个私密标签页",
+    "zh_other": "%d 个私密标签页"
+  },
+  {
+    "idx": 110,
+    "one": "Bare will load your page when ready",
+    "other": "Bare will load your pages when ready",
+    "zh_one": "页面准备就绪后，Bare 将为您加载",
+    "zh_other": "页面准备就绪后，Bare 将为您加载"
+  },
+  {
+    "idx": 111,
+    "one": "Bare will block cookies again tomorrow",
+    "other": "%d days until cookies are blocked again",
+    "zh_one": "Bare 将从明天起再次屏蔽 Cookie",
+    "zh_other": "距离再次屏蔽 Cookie 还有 %d 天"
+  },
+  {
+    "idx": 141,
+    "one": "Bare found a reused password that you could improve",
+    "other": "Bare found %d reused passwords that you could improve",
+    "zh_one": "Bare 发现了 1 个重复使用的密码，建议您修改",
+    "zh_other": "Bare 发现了 %d 个重复使用的密码，建议您修改"
+  },
+  {
+    "idx": 142,
+    "one": "Bare stopped a site you haven’t visited recently from sending you notifications",
+    "other": "Bare stopped sites you haven’t visited recently from sending you notifications",
+    "zh_one": "Bare 已禁止一个您最近未访问的网站向您发送通知",
+    "zh_other": "Bare 已禁止多个您最近未访问的网站向您发送通知"
+  },
+  {
+    "idx": 143,
+    "one": "Bare stopped this site from sending notifications because of spam or deceptive content",
+    "other": "Bare stopped these sites from sending notifications because of spam or deceptive content",
+    "zh_one": "由于存在垃圾内容或欺诈性内容，Bare 已禁止此网站发送通知",
+    "zh_other": "由于存在垃圾内容或欺诈性内容，Bare 已禁止这些网站发送通知"
+  },
+  {
+    "idx": 144,
+    "one": "Bare found a weak password that you could improve",
+    "other": "Bare found %d weak passwords that you could improve",
+    "zh_one": "Bare 发现了 1 个弱密码，建议您修改",
+    "zh_other": "Bare 发现了 %d 个弱密码，建议您修改"
+  }
+]
